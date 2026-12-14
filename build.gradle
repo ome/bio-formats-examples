@@ -4,7 +4,7 @@ plugins {
 }
 
 group = "org.openmicroscopy"
-version = "8.6.0-SNAPSHOT"
+version = "9.0.0"
 
 
 repositories {
@@ -22,7 +22,7 @@ repositories {
 }
 
 dependencies {
-    implementation "ome:formats-bsd:8.5.0"
+    implementation "org.openmicroscopy:formats-bsd:9.0.0"
     implementation "ch.qos.logback:logback-classic:1.3.16"
 }
 
